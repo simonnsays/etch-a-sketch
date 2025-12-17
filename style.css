@@ -1,0 +1,23 @@
+body {
+    display: flex;
+    flex-direction: column;
+}
+.container {
+    width: 540px;
+    height: 540px;
+    display: flex;
+    flex-direction: column;
+    border: 5px solid black;
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    /* margin: auto; */
+    flex-grow: 1;
+}
+
+.column {
+    flex-grow: 1;
+}
